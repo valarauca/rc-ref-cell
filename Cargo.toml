@@ -1,0 +1,12 @@
+[package]
+name = "rc-ref-cell"
+version = "0.0.1"
+edition = "2024"
+description = "Rc<RefCell<T>> but flexiable Read/Write guards"
+license = "MIT"
+
+[dependencies]
+
+[package.metadata.docs.rs]
+all-features = true
+rustdoc-args = ["--cfg", "docsrs"]
